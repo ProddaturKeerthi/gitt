@@ -1,0 +1,78 @@
+/* Default (Light Mode) */
+body {
+  font-family: 'Poppins', sans-serif;
+  background: linear-gradient(to bottom, #a0e9fd, #ffffff);
+  margin: 0;
+  display: flex;
+  justify-content: center;
+  padding: 50px 0;
+  transition: background 0.3s, color 0.3s;
+}
+
+.app-container {
+  background-color: #fff;
+  padding: 25px;
+  width: 360px;
+  border-radius: 25px;
+  box-shadow: 0 15px 40px rgba(0,0,0,0.2);
+  animation: fadeIn 0.6s ease-in-out;
+  transition: background-color 0.3s, color 0.3s;
+}
+
+header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+header h1 {
+  color: #333;
+  font-size: 1.8rem;
+  margin: 0;
+  font-weight: 600;
+}
+
+#theme-toggle {
+  border: none;
+  background: none;
+  font-size: 1.5rem;
+  cursor: pointer;
+  transition: transform 0.2s;
+}
+
+#theme-toggle:hover {
+  transform: rotate(20deg);
+}
+
+/* Dark Mode */
+body.dark {
+  background: linear-gradient(to bottom, #2c3e50, #1a252f);
+  color: #eee;
+}
+
+body.dark .app-container {
+  background-color: #2b2b2b;
+  color: #eee;
+}
+
+body.dark header h1 {
+  color: #eee;
+}
+
+body.dark .task-list li {
+  background-color: #3a3a3a;
+  color: #eee;
+}
+
+body.dark .add-task input {
+  background-color: #444;
+  color: #eee;
+}
+
+body.dark .add-task button {
+  background-color: #6ab04c;
+}
+
+body.dark .add-task button:hover {
+  background-color: #58a43a;
+}
